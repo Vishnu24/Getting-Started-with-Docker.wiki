@@ -17,3 +17,6 @@ sudo apt-get update
 
 apt-cache search docker-ce
 https://unix.stackexchange.com/questions/363048/unable-to-locate-package-docker-ce-on-a-64bit-ubuntu
+
+Add User in Group
+usermod -aG docker ${USER}
