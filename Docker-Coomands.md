@@ -35,6 +35,7 @@ docekr image remove <imageId>  : remove iamge from local
 
 
 Docker container run\pause\unpause\stop\kill
+docekr container prune : will clean up all container not running
 QA
 * Docker network bridge ?
 * what is docker Official image for some repo ?
