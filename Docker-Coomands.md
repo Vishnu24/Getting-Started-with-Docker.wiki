@@ -32,6 +32,11 @@ docker search mySql : to search image on docker hub.
 docker image history <imageID> : to get history of image creation
 docker image inspect <iamgeId> : for image information
 docekr image remove <imageId>  : remove iamge from local
+
+
+Docker container run\pause\unpause\stop\kill
 QA
 * Docker network bridge ?
-* Waht is docker Official image for some repo ?
+* what is docker Official image for some repo ?
+* difference b/w kill and stop command of container.
+*Use of --restart=always param
