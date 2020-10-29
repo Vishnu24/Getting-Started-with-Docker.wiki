@@ -1,1 +1,29 @@
 Docker Commands
+
+**docker pull in28min/todo-rest-api-h2:1.0.0.RELEASE**
+Pull the docker image from docekr registry
+
+1. **docker run -d -p 80:80 docker/getting-started**
+
+You'll notice a few flags being used. Here's some more info on them:
+
+-* d - run the container in detached mode (in the background)
+* -p 80:80 - map port 80 of the host to port 80 in the container
+* docker/getting-started - the image to use
+
+docker ls : to list container in linux on window use ps.
+
+**>docker images**
+* REPOSITORY                 TAG                 IMAGE ID            CREATED             SIZE
+* docker/getting-started     latest              1f32459ef038        3 months ago        26.8MB
+* in28min/todo-rest-api-h2   1.0.0.RELEASE       f8049a029560        16 months ago       143MB
+
+**Docekr Tag**
+
+* G:\Docker Projects>docker tag in28min/todo-rest-api-h2:1.0.0.RELEASE in28min/todo-rest-api-h2:latest
+* G:\Docker Projects>docker images
+* REPOSITORY                 TAG                 IMAGE ID            CREATED             SIZE
+* docker/getting-started     latest              1f32459ef038        3 months ago        26.8MB
+* in28min/todo-rest-api-h2   1.0.0.RELEASE       f8049a029560        16 months ago       143MB
+* in28min/todo-rest-api-h2   latest              f8049a029560        16 months ago       143MB
+Docker network bridge ?
